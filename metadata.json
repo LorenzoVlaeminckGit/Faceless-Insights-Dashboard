@@ -1,0 +1,6 @@
+{
+  "name": "Faceless Channels Tracker",
+  "description": "Dashboard for tracking and managing YouTube and TikTok faceless channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
